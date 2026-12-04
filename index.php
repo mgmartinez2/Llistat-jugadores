@@ -14,7 +14,9 @@ if (isset($_SESSION['lista_jugadores'])){
 	foreach ($_SESSION['lista_jugadores'] as $posicion => $jugador){
 
 	echo "<li>".$jugador['nom']." : ".$jugador['nacionalidad'];
-	ECHO " [ <a href='show_player.php?id=$posicion'>Detalles</a> ]";
+	echo " [ <a href='show_player.php?id=$posicion'>Detalles</a> ]";
+	echo " [ <a href='edit_player.php?id=$posicion'>Modificar</a> ]";
+	echo " [ <a href='del_player.php?id=$posicion'>Borrar</a> ]";
 	echo "</li>";
 
 	}
